@@ -1,4 +1,3 @@
-## Hi there 👋
 <!--
 **npmdunnzx/npmdunnzx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -19,10 +18,10 @@ Here are some ideas to get you started:
   💻 A Software Engineer Intern from Ho Chi Minh City, Vietnam </br>
 </h2>
 
-<p> How to reach me: <a>npmd1029@gmail.com</a></p>
-## 🛠 Tech Stack
+<p>📫 How to reach me: <a>npmd1029@gmail.com</a></p>
+
 <h2> Languages and Tools
-<p align="center">
+<p >
   <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,postgres,js,java,python,docker,git" />
 </p>
 
