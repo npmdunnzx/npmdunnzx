@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 <h1 align="center">Hi 👋, I'm Dung Nguyen</h1>
 
 <h2 align="center">
-  💻 A Software Engineer Intern from Ho Chi Minh City, Vietnam </br>
+  💻 A Software Engineer Fresher from Ho Chi Minh City, Vietnam </br>
 </h2>
 
 <p>📫 How to reach me: <a>npmd1029@gmail.com</a></p>
